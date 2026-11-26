@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">من الخردوات إلى الاختراعات</string>
+    <string name="brand_subtitle">Scrap2Invention · مهندسك الشخصي</string>
+    <string name="home_main_cta">اصنع شيئاً مفيداً من خردواتك</string>
+    <string name="ai_preview_notice">وضع المعاينة التجريبي: النتائج المعروضة حالياً نماذج إرشادية محلية، لأن الذكاء الاصطناعي السحابي (Gemini عبر Firebase AI Logic) غير مفعّل بعد. يمكنك الاعتماد على التصحيح اليدوي وحفظ مشاريعك ومخزونك محلياً بأمان.</string>
+    <string name="fix_help_cta">ساعدني في إصلاح المشكلة</string>
+</resources>
